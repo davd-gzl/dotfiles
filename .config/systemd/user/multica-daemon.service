@@ -1,0 +1,14 @@
+# Multica's local agent runtime, started at login. The user manager's PATH is
+# /usr/local/bin:/usr/bin alone, so the agent CLIs' directories are added.
+[Unit]
+Description=Multica agent runtime daemon
+After=network-online.target
+
+[Service]
+Environment=PATH=%h/.local/bin:%h/.opencode/bin:/usr/local/bin:/usr/bin
+ExecStart=/usr/local/bin/multica daemon start --foreground
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
