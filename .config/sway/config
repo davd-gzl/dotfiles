@@ -13,6 +13,7 @@ font pango:monospace 10
 ### Start some background apps
 exec nm-applet
 exec mako
+exec $HOME/.config/waybar/scripts/do-not-disturb.sh restore
 # Blue light filter. Temperatures live in the script, which the waybar button
 # shares so the two never disagree, and the location in the private settings.
 exec $HOME/.config/waybar/scripts/wlsunset-toggle.sh start

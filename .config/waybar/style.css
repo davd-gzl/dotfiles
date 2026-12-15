@@ -42,6 +42,7 @@ window#waybar {
 #custom-theme,
 #custom-wlsunset,
 #custom-syncthing,
+#custom-do-not-disturb,
 #custom-power {
   background: transparent;
   color: @text;
@@ -101,6 +102,10 @@ window#waybar {
 #custom-syncthing.on             { color: @green;   }
 #custom-syncthing.off            { color: @overlay; }
 #custom-syncthing:hover          { background: alpha(@surface, 0.6); }
+
+#custom-do-not-disturb.enabled  { color: @peach; }
+#custom-do-not-disturb.unavailable { color: @overlay; }
+#custom-do-not-disturb:hover   { background: alpha(@surface, 0.6); }
 
 /* Power button — subtle red on hover */
 #custom-power {

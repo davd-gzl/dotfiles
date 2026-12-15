@@ -62,3 +62,6 @@ border-color=#fab387
 # Elicitation (MCP structured input) — sky
 [app-name="Claude Code" category=claude-elicit]
 border-color=#89dceb
+
+[mode=do-not-disturb]
+invisible=1

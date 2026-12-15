@@ -13,6 +13,7 @@
     "custom/syncthing",
     "idle_inhibitor",
     "sway/language",
+    "custom/do-not-disturb",
     "pulseaudio",
     "network",
     "backlight",
@@ -47,6 +48,16 @@
     "on-click": "$HOME/.config/waybar/scripts/syncthing-toggle.sh toggle",
     "interval": 10,
     "signal": 10,
+    "tooltip": true
+  },
+
+  "custom/do-not-disturb": {
+    "format": "{}",
+    "return-type": "json",
+    "exec": "$HOME/.config/waybar/scripts/do-not-disturb.sh status",
+    "on-click": "$HOME/.config/waybar/scripts/do-not-disturb.sh toggle",
+    "interval": 5,
+    "exec-on-event": true,
     "tooltip": true
   },
 
